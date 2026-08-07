@@ -1,0 +1,10 @@
+{
+  "name": "MimicQuest Preschool MR Engine",
+  "description": "A deterministic AI-powered Mixed Reality learning experience for preschool children (ages 3–6) with hand gestures, story generation, large interactive targets, and playful mascot guidance.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
